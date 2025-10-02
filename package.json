@@ -1,0 +1,15 @@
+{
+  "name": "dashboard-animales-mvp",
+  "version": "1.0.0",
+  "description": "MVP para gestión de perfiles de animales",
+  "scripts": {
+    "dev": "python -m http.server 3000",
+    "build": "echo 'Build completo'",
+    "start": "python -m http.server 3000"
+  },
+  "keywords": ["animales", "dashboard", "mvp"],
+  "author": "Tu Nombre",
+  "license": "MIT",
+  "dependencies": {},
+  "devDependencies": {}
+}
